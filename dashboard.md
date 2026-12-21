@@ -17,7 +17,7 @@
 
 **lib**
 
-- [**wutils**](https://github.com/Weidows/wutils) — ★ 5 · fork 1 · Go · 4.4%： Go 学习与开发期 utils/demos 合集 / ★5 · 持续更新的工具箱
+- [**wutils**](https://github.com/Weidows/wutils) — ★ 5 · fork 1 · Go · 4.3%： Go 学习与开发期 utils/demos 合集 / ★5 · 持续更新的工具箱
 - [**userscripts**](https://github.com/Weidows/userscripts) — ★ 2 · JavaScript · 4.0%： 油猴/ScriptCat 用户脚本合集 / 后台静默自动化签到
 - [**greasyfork-cli**](https://github.com/Weidows/greasyfork-cli) — ★ 1 · fork 1 · TypeScript · 4.0%： Unofficial Greasy Fork client + CLI. Search, inspect and dow
 - [**open-dicom-toolkit**](https://github.com/Weidows/open-dicom-toolkit) — ★ 1 · Python · 4.0%： DICOM 医学影像工具包 / Python 解析/处理流水线
@@ -29,7 +29,7 @@
 
 **org**
 
-- [**Crosstalk-rainbow-fart**](https://github.com/Weidows-projects/Crosstalk-rainbow-fart) — ★ 68 · fork 6 · 12.8%： 相声Rainbow-Fart语音包 特色相声彩虹屁Rainbow-Fart语音包,包含由郭德纲老师为首的各路达人在你敲代
+- [**Crosstalk-rainbow-fart**](https://github.com/Weidows-projects/Crosstalk-rainbow-fart) — ★ 68 · fork 6 · 12.9%： 相声Rainbow-Fart语音包 特色相声彩虹屁Rainbow-Fart语音包,包含由郭德纲老师为首的各路达人在你敲代
 - [**Live2dLoader**](https://github.com/Weidows-projects/Live2dLoader) — ★ 30 · fork 1 · JavaScript · 9.1%： 易用且适用于所有模型的live2d-web库, 手把手教做人(
 - [**Keeper**](https://github.com/Weidows-projects/Keeper) — ★ 13 · fork 1 · Batchfile · 9.1%： 刷绿格子GitHub+Gitee | 唤醒服务器 | 爬取必应图片 | 镜像GitHub->Gitee | 本地管理体系
 - [**scoop-3rd**](https://github.com/Weidows-projects/scoop-3rd) — ★ 11 · fork 1 · PowerShell · 8.3%： third-party scoop bucket. Welcome pull requests!
