@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "repos": {
     "Weidows-projects/Crosstalk-rainbow-fart": {
       "stars": 68,
@@ -22,7 +22,7 @@
       "forks": 1,
       "watchers": 1,
       "language": "Batchfile",
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-24",
       "description": "✅ 刷绿格子GitHub+Gitee | 唤醒服务器 | 爬取必应图片 | 镜像GitHub->Gitee | 本地管理体系...etc"
     },
     "Weidows-projects/scoop-3rd": {
@@ -30,7 +30,7 @@
       "forks": 1,
       "watchers": 1,
       "language": "PowerShell",
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-24",
       "description": "☘third-party scoop bucket. Welcome pull requests!"
     },
     "Weidows/embeddinggemma2-zh": {
@@ -122,11 +122,11 @@
       "description": "⭐️ Weidow's Rainmeter-Skins ⭐️ 雨滴桌面皮肤备份仓库"
     },
     "Weidows/dsh-whalechan-herself": {
-      "stars": 4,
+      "stars": 5,
       "forks": 1,
       "watchers": 0,
       "language": "JavaScript",
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-24",
       "description": "给 DeepSeek Harness 装一个鲸鱼娘（DeepSeek娘）Agent 预设：完整干活能力 + 人设，开工吐槽、收工讨饭，按概率发表情包（设置页可调）。"
     },
     "Weidows/dsh-icon": {
@@ -134,7 +134,7 @@
       "forks": 0,
       "watchers": 0,
       "language": "JavaScript",
-      "pushed": "2026-12-15",
+      "pushed": "2026-12-24",
       "description": "DSH bundle that renders JetBrains file-type icons before the file paths in tool-call rows; theme switchable in Settings."
     },
     "Weidows/dsh-git": {
