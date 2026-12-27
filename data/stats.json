@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "repos": {
     "Weidows-projects/Crosstalk-rainbow-fart": {
       "stars": 68,
@@ -22,7 +22,7 @@
       "forks": 1,
       "watchers": 1,
       "language": "Batchfile",
-      "pushed": "2026-12-26",
+      "pushed": "2026-12-27",
       "description": "✅ 刷绿格子GitHub+Gitee | 唤醒服务器 | 爬取必应图片 | 镜像GitHub->Gitee | 本地管理体系...etc"
     },
     "Weidows-projects/scoop-3rd": {
@@ -30,7 +30,7 @@
       "forks": 1,
       "watchers": 1,
       "language": "PowerShell",
-      "pushed": "2026-12-26",
+      "pushed": "2026-12-27",
       "description": "☘third-party scoop bucket. Welcome pull requests!"
     },
     "Weidows/embeddinggemma2-zh": {
@@ -134,7 +134,7 @@
       "forks": 0,
       "watchers": 0,
       "language": "JavaScript",
-      "pushed": "2026-12-24",
+      "pushed": "2026-12-27",
       "description": "DSH bundle that renders JetBrains file-type icons before the file paths in tool-call rows; theme switchable in Settings."
     },
     "Weidows/dsh-git": {
