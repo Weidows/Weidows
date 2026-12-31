@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "repos": {
     "Weidows-projects/Crosstalk-rainbow-fart": {
       "stars": 68,
@@ -22,7 +22,7 @@
       "forks": 1,
       "watchers": 1,
       "language": "Batchfile",
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "description": "✅ 刷绿格子GitHub+Gitee | 唤醒服务器 | 爬取必应图片 | 镜像GitHub->Gitee | 本地管理体系...etc"
     },
     "Weidows-projects/scoop-3rd": {
@@ -30,7 +30,7 @@
       "forks": 1,
       "watchers": 1,
       "language": "PowerShell",
-      "pushed": "2026-12-30",
+      "pushed": "2026-12-31",
       "description": "☘third-party scoop bucket. Welcome pull requests!"
     },
     "Weidows/embeddinggemma2-zh": {
@@ -38,7 +38,7 @@
       "forks": 0,
       "watchers": 0,
       "language": "Python",
-      "pushed": "2026-12-22",
+      "pushed": "2026-12-30",
       "description": "C-MTEB (MTEB(cmn, v1)) evaluation of google/embeddinggemma-2 — 31 Chinese tasks, with same-harness bge-m3 baseline and a text-modality fix"
     },
     "Weidows/wutils": {
